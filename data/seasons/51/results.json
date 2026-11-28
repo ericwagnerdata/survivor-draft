@@ -1,6 +1,6 @@
 {
   "season": 51,
-  "currentEpisode": 9,
+  "currentEpisode": 10,
   "episodes": [
     {
       "episode": 1,
@@ -671,6 +671,59 @@
         ],
         "votes_against": {
           "Lewis Kelly": 0
+        }
+      }
+    },
+    {
+      "episode": 10,
+      "title": "",
+      "airDate": "2026-11-25",
+      "eliminated": [
+        "Maggie Nestor",
+        "Carter Krull"
+      ],
+      "scores": {
+        "Aaliyah Puglia": 1,
+        "Alexis Levine": 1,
+        "Ana Sani": 1,
+        "Angelica \"Jelly\" Loblack": 0,
+        "Brady Booker": 1,
+        "Carter Krull": 6,
+        "Cristian Chavez": 4,
+        "Danny \"Kilby\" Kilby": 1,
+        "Devin Way": 0,
+        "Eric Macksoud": 0,
+        "Jenna Doore": 1,
+        "Kristin Flickinger": 1,
+        "Lewis Kelly": 1,
+        "Linnea Capobianco": 1,
+        "Maggie Nestor": 8,
+        "Mike Pinsky": 3,
+        "Ori Jean-Charles": 1,
+        "Patt Cannaday": 1,
+        "Rob Antonson": 1,
+        "Sharonda Cox": 2,
+        "Thien An Nguyen": 0
+      },
+      "events": {
+        "indiv_reward": [
+          "Cristian Chavez",
+          "Maggie Nestor",
+          "Mike Pinsky",
+          "Sharonda Cox"
+        ],
+        "indiv_immunity": [
+          "Cristian Chavez",
+          "Mike Pinsky"
+        ],
+        "water_well": [
+          "Carter Krull",
+          "Cristian Chavez",
+          "Sharonda Cox"
+        ],
+        "votes_against": {
+          "Maggie Nestor": 7,
+          "Carter Krull": 5
         }
       }
     }
