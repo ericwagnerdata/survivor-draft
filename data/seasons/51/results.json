@@ -1,6 +1,6 @@
 {
   "season": 51,
-  "currentEpisode": 10,
+  "currentEpisode": 11,
   "episodes": [
     {
       "episode": 1,
@@ -724,6 +724,77 @@
         "votes_against": {
           "Maggie Nestor": 7,
           "Carter Krull": 5
+        }
+      }
+    },
+    {
+      "episode": 11,
+      "title": "",
+      "airDate": "2026-12-09",
+      "eliminated": [
+        "Cristian Chavez"
+      ],
+      "scores": {
+        "Aaliyah Puglia": 1,
+        "Alexis Levine": 1,
+        "Ana Sani": 1,
+        "Angelica \"Jelly\" Loblack": 4,
+        "Brady Booker": 1,
+        "Carter Krull": 1,
+        "Cristian Chavez": 6,
+        "Danny \"Kilby\" Kilby": 1,
+        "Devin Way": 2,
+        "Eric Macksoud": 2,
+        "Jenna Doore": 1,
+        "Kristin Flickinger": 1,
+        "Lewis Kelly": 1,
+        "Linnea Capobianco": 1,
+        "Maggie Nestor": 1,
+        "Mike Pinsky": 0,
+        "Ori Jean-Charles": 1,
+        "Patt Cannaday": 1,
+        "Rob Antonson": 1,
+        "Sharonda Cox": 7,
+        "Thien An Nguyen": 1
+      },
+      "events": {
+        "indiv_reward": [
+          "Angelica \"Jelly\" Loblack",
+          "Devin Way",
+          "Sharonda Cox"
+        ],
+        "indiv_immunity": [
+          "Sharonda Cox"
+        ],
+        "tree_mail": [
+          "Cristian Chavez"
+        ],
+        "make_fire": [
+          "Eric Macksoud"
+        ],
+        "find_food": [
+          "Thien An Nguyen",
+          "Devin Way"
+        ],
+        "exile": [
+          "Sharonda Cox"
+        ],
+        "play_idol": [
+          "Angelica \"Jelly\" Loblack",
+          "Sharonda Cox"
+        ],
+        "gain_idol": [
+          "Cristian Chavez"
+        ],
+        "gain_advantage": [
+          "Angelica \"Jelly\" Loblack",
+          "Sharonda Cox"
+        ],
+        "shot_in_dark": [
+          "Eric Macksoud"
+        ],
+        "votes_against": {
+          "Cristian Chavez": 4
         }
       }
     }
